@@ -1,0 +1,27 @@
+{
+  "id": "hotkey-control",
+  "name": "快捷键控制",
+  "version": "0.1.0",
+  "capability_mode": "host",
+  "permissions": [
+    "hotkey.control"
+  ],
+  "actions": [
+    "hotkey.register",
+    "hotkey.unregister"
+  ],
+  "frontend": {
+    "entry": "frontend/index.html",
+    "route": "/plugins/hotkey-control",
+    "pages": [
+      {
+        "id": "main",
+        "title": "快捷键控制",
+        "route": "/plugins/hotkey-control",
+        "description": "注册或解绑系统级快捷键",
+        "order": 10
+      }
+    ]
+  },
+  "backend": {}
+}

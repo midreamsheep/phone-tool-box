@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>音量控制</title>
+  <link rel="stylesheet" href="/plugins/volume-control/ui/style.css" />
+</head>
+<body>
+  <main class="container">
+    <a class="back" href="/app">← 返回控制台</a>
+    <section class="panel hero">
+      <h1>VOLUME CONTROL // SELF PLUGIN</h1>
+      <p class="hint">动作: audio.get_volume / audio.set_volume / audio.toggle_mute</p>
+      <div class="chips">
+        <span class="chip ok">self-capability</span>
+        <span class="chip">windows-audio</span>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="row">
+        <button id="getVolumeBtn">读取当前音量</button>
+        <button id="toggleMuteBtn">切换静音</button>
+      </div>
+      <div class="row">
+        <label for="volumeInput">目标音量</label>
+        <input id="volumeInput" type="range" min="0" max="100" value="40" />
+        <span id="volumeValue">40</span>
+        <button id="setVolumeBtn">设置音量</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h3>执行结果</h3>
+      <pre id="result">{}</pre>
+    </section>
+  </main>
+  <script src="/assets/session-client.js"></script>
+  <script src="/plugins/volume-control/ui/app.js"></script>
+</body>
+</html>

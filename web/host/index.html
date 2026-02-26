@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Phone Tool Box</title>
+  <link rel="stylesheet" href="/assets/host.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="header panel">
+      <div class="title-row">
+        <h1 class="title">PHONE TOOL BOX // CONTROL HUB</h1>
+        <span class="meta" id="summary">加载中...</span>
+      </div>
+      <p class="intro">Windows 服务端 · Android 客户端 · HTTP/TLS可选 · 单客户端会话</p>
+      <div class="chips">
+        <span class="chip">MVP: 音量</span>
+        <span class="chip">MVP: 剪贴板</span>
+        <span class="chip">MVP: 媒体控制</span>
+      </div>
+    </section>
+
+    <section id="empty" class="empty panel" style="display:none;">暂无可展示插件页面</section>
+    <section id="grid" class="grid"></section>
+
+    <section class="pager panel">
+      <span class="meta" id="pagerMeta">第 1 / 1 页</span>
+      <div>
+        <button id="prevBtn">上一页</button>
+        <button id="nextBtn">下一页</button>
+      </div>
+    </section>
+  </main>
+  <script src="/assets/session-client.js"></script>
+  <script src="/assets/host.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>媒体控制</title>
+  <link rel="stylesheet" href="/plugins/media-control/ui/style.css" />
+</head>
+<body>
+  <main class="container">
+    <a class="back" href="/app">← 返回控制台</a>
+    <section class="panel hero">
+      <h1>MEDIA CONTROL // SELF PLUGIN</h1>
+      <p class="hint">动作: media.play_pause / media.previous / media.next</p>
+      <div class="chips">
+        <span class="chip ok">self-capability</span>
+        <span class="chip">windows-media-key</span>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="keys">
+        <button id="prevBtn">上一首</button>
+        <button id="playPauseBtn">播放 / 暂停</button>
+        <button id="nextBtn">下一首</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h3>执行结果</h3>
+      <pre id="result">{}</pre>
+    </section>
+  </main>
+  <script src="/assets/session-client.js"></script>
+  <script src="/plugins/media-control/ui/app.js"></script>
+</body>
+</html>

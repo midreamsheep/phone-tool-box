@@ -1,0 +1,112 @@
+:root {
+  --bg: #edf3f8;
+  --bg2: #f8fbff;
+  --panel: #ffffff;
+  --text: #152233;
+  --muted: #4e6278;
+  --border: #b9c9db;
+  --edge: #88a4c3;
+  --accent: #0f6dff;
+  --ok: #0ea56b;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  color: var(--text);
+  font-family: "Consolas", "JetBrains Mono", "Fira Code", "Microsoft YaHei", monospace;
+  background:
+    linear-gradient(rgba(136, 164, 195, 0.12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(136, 164, 195, 0.12) 1px, transparent 1px),
+    radial-gradient(circle at 20% -10%, var(--bg2), var(--bg));
+  background-size: 18px 18px, 18px 18px, auto;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 18px 14px 26px;
+}
+
+.back {
+  display: inline-block;
+  color: var(--accent);
+  text-decoration: none;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.panel {
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--panel);
+  box-shadow: 4px 4px 0 rgba(21, 34, 51, 0.07);
+  padding: 13px;
+  margin-bottom: 12px;
+}
+
+.hero h1 {
+  margin: 0 0 6px;
+  font-size: 17px;
+}
+
+.hint {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.chips {
+  margin-top: 8px;
+  display: flex;
+  gap: 6px;
+}
+
+.chip {
+  border: 1px solid var(--edge);
+  border-radius: 999px;
+  padding: 2px 8px;
+  font-size: 11px;
+  background: #f5f9ff;
+}
+
+.chip.ok {
+  border-color: #80d9b7;
+  color: #007a4b;
+  background: #e9fff5;
+}
+
+.keys {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+button {
+  border: 1px solid var(--edge);
+  border-radius: 3px;
+  padding: 9px 10px;
+  font-size: 13px;
+  font-family: inherit;
+  background: #fff;
+  cursor: pointer;
+}
+
+button:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+pre {
+  margin: 0;
+  background: #102132;
+  color: #d8e8f9;
+  border-radius: 4px;
+  border: 1px solid #27435d;
+  padding: 10px;
+  min-height: 120px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-size: 12px;
+}

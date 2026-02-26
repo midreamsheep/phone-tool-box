@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>快捷键控制</title>
+  <link rel="stylesheet" href="/plugins/hotkey-control/ui/style.css" />
+</head>
+<body>
+  <main class="container">
+    <a class="back" href="/app">← 返回控制台</a>
+    <section class="panel hero">
+      <h1>HOTKEY CONTROL // HOST CAPABILITY</h1>
+      <p class="hint">动作: hotkey.register / hotkey.unregister</p>
+      <div class="chips">
+        <span class="chip host">host-capability</span>
+        <span class="chip">windows-global-hotkey</span>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="row">
+        <label for="hotkeyInput">快捷键</label>
+        <input id="hotkeyInput" value="Ctrl+Shift+K" />
+        <button id="registerBtn">注册快捷键</button>
+        <button id="unregisterBtn">解绑快捷键</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h3>执行结果</h3>
+      <pre id="result">{}</pre>
+    </section>
+  </main>
+  <script src="/assets/session-client.js"></script>
+  <script src="/plugins/hotkey-control/ui/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+{
+  "id": "media-control",
+  "name": "媒体控制",
+  "version": "0.1.0",
+  "capability_mode": "self",
+  "permissions": [
+    "media.control"
+  ],
+  "actions": [
+    "media.play_pause",
+    "media.previous",
+    "media.next"
+  ],
+  "frontend": {
+    "entry": "frontend/index.html",
+    "route": "/plugins/media-control",
+    "pages": [
+      {
+        "id": "main",
+        "title": "媒体控制",
+        "route": "/plugins/media-control",
+        "description": "播放/暂停、上一首、下一首",
+        "order": 40
+      }
+    ]
+  },
+  "backend": {
+    "entry": "target/debug/self_plugin_mock.exe",
+    "api_namespace": "media"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "clipboard-sync",
+  "name": "剪贴板同步",
+  "version": "0.1.0",
+  "capability_mode": "self",
+  "permissions": [
+    "clipboard.read",
+    "clipboard.write"
+  ],
+  "actions": [
+    "clipboard.get",
+    "clipboard.set",
+    "clipboard.subscribe"
+  ],
+  "frontend": {
+    "entry": "frontend/index.html",
+    "route": "/plugins/clipboard-sync",
+    "pages": [
+      {
+        "id": "main",
+        "title": "剪贴板同步",
+        "route": "/plugins/clipboard-sync",
+        "description": "双向同步电脑与 Android 剪贴板",
+        "order": 20
+      }
+    ]
+  },
+  "backend": {
+    "entry": "target/debug/self_plugin_mock.exe",
+    "api_namespace": "clipboard"
+  }
+}
